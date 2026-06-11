@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/UsandoDoWhile/">
+    <Project Path="ContadorDePosNegYCeros/ContadorDePosNegYCeros.csproj" Id="dc5c46ed-2ec2-46fb-b71b-c8fbb9501af1" />
+  </Folder>
+  <Folder Name="/UsandoFor/">
+    <Project Path="ContarRepeticionNumeros/ContarRepeticionNumeros.csproj" Id="dfe5666c-5d82-43d7-919f-f54913a9d0c6" />
+    <Project Path="NumerosParesHasta50/NumerosParesHasta50.csproj" />
+    <Project Path="PromedioNotas/PromedioNotas.csproj" />
+    <Project Path="TablaDeMultiplicar/TablaDeMultiplicar.csproj" />
+    <Project Path="UsandoFor/ContantoA10/ContantoA10.csproj" />
+    <Project Path="ValorMayorYMenor/ValorMayorYMenor.csproj" />
+  </Folder>
+  <Folder Name="/UsandoForeach/">
+    <Project Path="ArregloDe5Numeros/ArregloDe5Numeros.csproj" />
+  </Folder>
+  <Folder Name="/UsandoWhile/">
+    <Project Path="BusquedaEnArreglo/BusquedaEnArreglo.csproj" Id="fc52c5d5-3908-4398-be52-123987e5a3b6" />
+    <Project Path="SumaDePrimeros100NumerosNaturales/SumaDePrimeros100NumerosNaturales.csproj" />
+  </Folder>
+</Solution>
